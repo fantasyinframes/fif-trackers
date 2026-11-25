@@ -521,6 +521,11 @@
 "pos": "TE",
 "team": "IND"
 },
+"00-0033463": {
+"detail": "DE",
+"pos": "EDGE",
+"team": "IND"
+},
 "00-0033523": {
 "detail": "DT",
 "idp_name": "Jonathan Allen",
@@ -652,6 +657,11 @@
 "00-0033906": {
 "pos": "RB",
 "team": "NO"
+},
+"00-0033907": {
+"detail": "OLB",
+"pos": "EDGE",
+"team": "NYG"
 },
 "00-0033908": {
 "pos": "WR",
@@ -1036,7 +1046,7 @@
 "detail": "CB",
 "idp_name": "Isaac Yiadom",
 "pos": "CB",
-"team": "WAS"
+"team": "CHI"
 },
 "00-0034782": {
 "detail": "DT",
@@ -2423,6 +2433,10 @@
 "pos": "S",
 "team": "MIA"
 },
+"00-0036679": {
+"pos": "QB",
+"team": "IND"
+},
 "00-0036682": {
 "detail": "DE",
 "idp_name": "Malik Herring",
@@ -2648,6 +2662,11 @@
 "idp_name": "Pete Werner",
 "pos": "LB",
 "team": "NO"
+},
+"00-0036932": {
+"detail": "OLB",
+"pos": "EDGE",
+"team": "GB"
 },
 "00-0036933": {
 "detail": "OLB",
@@ -3248,7 +3267,8 @@
 "00-0037312": {
 "detail": "ILB",
 "idp_name": "Chance Campbell",
-"pos": "LB"
+"pos": "LB",
+"team": "PHI"
 },
 "00-0037313": {
 "detail": "CB",
@@ -6445,6 +6465,11 @@
 "idp_name": "Mike Reid",
 "pos": "S",
 "team": "NO"
+},
+"00-0040296": {
+"detail": "CB",
+"pos": "CB",
+"team": "TEN"
 },
 "00-0040298": {
 "pos": "WR",
