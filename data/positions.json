@@ -25,7 +25,7 @@
 "detail": "OLB",
 "idp_name": "Von Miller",
 "pos": "EDGE",
-"team": "DAL"
+"team": "NYG"
 },
 "00-0027962": {
 "detail": "OLB",
@@ -483,7 +483,8 @@
 "wr": "Slot"
 },
 "00-0033319": {
-"pos": "QB"
+"pos": "QB",
+"team": "SEA"
 },
 "00-0033336": {
 "detail": "ILB",
@@ -1745,6 +1746,10 @@
 "00-0035993": {
 "pos": "QB",
 "team": "BAL"
+},
+"00-0036020": {
+"pos": "RB",
+"team": "CHI"
 },
 "00-0036037": {
 "detail": "SS",
@@ -3278,6 +3283,10 @@
 "pos": "RB",
 "team": "LV"
 },
+"00-0037306": {
+"pos": "TE",
+"team": "KC"
+},
 "00-0037310": {
 "detail": "OLB",
 "idp_name": "James Houston",
@@ -3457,7 +3466,7 @@
 "00-0037614": {
 "pos": "WR",
 "team": "CAR",
-"wr": "Outside"
+"wr": "Slot"
 },
 "00-0037615": {
 "detail": "ILB",
@@ -3585,6 +3594,11 @@
 "pos": "WR",
 "team": "DAL",
 "wr": "Slot"
+},
+"00-0037804": {
+"detail": "DE",
+"pos": "IDL",
+"team": "ARI"
 },
 "00-0037805": {
 "pos": "TE",
@@ -5272,7 +5286,7 @@
 "00-0039491": {
 "pos": "WR",
 "team": "CAR",
-"wr": "Slot"
+"wr": "Outside"
 },
 "00-0039515": {
 "detail": "ILB",
@@ -6623,9 +6637,10 @@
 "team": "JAX"
 },
 "00-0040425": {
-"detail": "SS",
+"detail": "FS",
 "idp_name": "JJ Roberts",
-"pos": "S"
+"pos": "S",
+"team": "TB"
 },
 "00-0040429": {
 "pos": "RB"
@@ -7343,7 +7358,8 @@
 "00-0040905": {
 "detail": "SS",
 "idp_name": "Cole Wisniewski",
-"pos": "S"
+"pos": "S",
+"team": "PHI"
 },
 "00-0040906": {
 "pos": "QB",
