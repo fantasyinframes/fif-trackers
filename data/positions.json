@@ -2476,6 +2476,11 @@
 "pos": "IDL",
 "team": "HOU"
 },
+"00-0036704": {
+"detail": "ILB",
+"pos": "LB",
+"team": "HOU"
+},
 "00-0036705": {
 "detail": "DT",
 "idp_name": "Sam Kamara",
@@ -3944,7 +3949,8 @@
 "00-0038429": {
 "detail": "ILB",
 "idp_name": "Liam Anderson",
-"pos": "LB"
+"pos": "LB",
+"team": "MIA"
 },
 "00-0038440": {
 "pos": "RB",
@@ -5037,6 +5043,11 @@
 "pos": "CB",
 "team": "JAX"
 },
+"00-0039354": {
+"detail": "DT",
+"pos": "IDL",
+"team": "SF"
+},
 "00-0039355": {
 "pos": "WR",
 "team": "WAS",
@@ -5171,7 +5182,8 @@
 "00-0039395": {
 "detail": "ILB",
 "idp_name": "Jamal Hill",
-"pos": "LB"
+"pos": "LB",
+"team": "ATL"
 },
 "00-0039396": {
 "detail": "DT",
@@ -6670,7 +6682,8 @@
 "team": "TB"
 },
 "00-0040429": {
-"pos": "RB"
+"pos": "RB",
+"team": "TB"
 },
 "00-0040431": {
 "pos": "WR",
