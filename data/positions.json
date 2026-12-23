@@ -405,7 +405,7 @@
 "team": "NE"
 },
 "00-0033093": {
-"detail": "DT",
+"detail": "DE",
 "idp_name": "Jonathan Bullard",
 "pos": "IDL",
 "team": "DAL"
@@ -1684,7 +1684,7 @@
 "team": "SF"
 },
 "00-0035718": {
-"detail": "DE",
+"detail": "DT",
 "idp_name": "Quinnen Williams",
 "pos": "IDL",
 "team": "DAL"
@@ -2930,7 +2930,7 @@
 "team": "BUF"
 },
 "00-0037051": {
-"detail": "DT",
+"detail": "DE",
 "idp_name": "Elijah Garcia",
 "pos": "IDL",
 "team": "DAL"
@@ -3504,7 +3504,7 @@
 "00-0037614": {
 "pos": "WR",
 "team": "CAR",
-"wr": "Slot"
+"wr": "Outside"
 },
 "00-0037615": {
 "detail": "ILB",
@@ -3851,9 +3851,9 @@
 "team": "DET"
 },
 "00-0038127": {
-"detail": "DT",
+"detail": "DE",
 "idp_name": "Logan Hall",
-"pos": "IDL",
+"pos": "EDGE",
 "team": "HOU"
 },
 "00-0038128": {
@@ -4295,7 +4295,7 @@
 "00-0038606": {
 "pos": "WR",
 "team": "JAX",
-"wr": "Slot"
+"wr": "Outside"
 },
 "00-0038608": {
 "pos": "WR",
@@ -4536,7 +4536,7 @@
 "00-0038840": {
 "pos": "WR",
 "team": "CAR",
-"wr": "Outside"
+"wr": "Slot"
 },
 "00-0038841": {
 "detail": "CB",
@@ -4586,6 +4586,11 @@
 "00-0038935": {
 "pos": "TE",
 "team": "JAX"
+},
+"00-0038937": {
+"detail": "DT",
+"pos": "IDL",
+"team": "DAL"
 },
 "00-0038938": {
 "pos": "WR",
@@ -5025,6 +5030,11 @@
 "00-0039325": {
 "pos": "RB"
 },
+"00-0039332": {
+"detail": "DT",
+"pos": "IDL",
+"team": "IND"
+},
 "00-0039337": {
 "pos": "WR",
 "team": "NYG",
@@ -5228,6 +5238,11 @@
 "00-0039398": {
 "pos": "QB",
 "team": "PHI"
+},
+"00-0039400": {
+"detail": "DT",
+"pos": "IDL",
+"team": "IND"
 },
 "00-0039401": {
 "detail": "DT",
@@ -7181,7 +7196,7 @@
 "idp_pos": "CB",
 "pos": "WR",
 "team": "JAX",
-"wr": "Outside"
+"wr": "Slot"
 },
 "00-0040719": {
 "pos": "RB",
