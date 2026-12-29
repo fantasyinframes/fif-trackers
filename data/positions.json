@@ -34,7 +34,7 @@
 "team": "NO"
 },
 "00-0027969": {
-"detail": "DT",
+"detail": "DE",
 "idp_name": "Cameron Heyward",
 "pos": "IDL",
 "team": "PIT"
@@ -304,6 +304,11 @@
 "pos": "S",
 "team": "TB"
 },
+"00-0032412": {
+"detail": "DT",
+"pos": "IDL",
+"team": "PIT"
+},
 "00-0032415": {
 "detail": "DE",
 "idp_name": "Matthew Judon",
@@ -318,7 +323,7 @@
 "00-0032464": {
 "pos": "WR",
 "team": "CHI",
-"wr": "Slot"
+"wr": "Outside"
 },
 "00-0032580": {
 "detail": "CB",
@@ -585,7 +590,8 @@
 "wr": "Outside"
 },
 "00-0033662": {
-"pos": "QB"
+"pos": "QB",
+"team": "PIT"
 },
 "00-0033699": {
 "pos": "RB",
@@ -705,7 +711,7 @@
 "team": "BAL"
 },
 "00-0033941": {
-"detail": "FS",
+"detail": "SS",
 "idp_name": "Rayshawn Jenkins",
 "pos": "S",
 "team": "BAL"
@@ -1489,7 +1495,8 @@
 "wr": "Outside"
 },
 "00-0035567": {
-"pos": "RB"
+"pos": "RB",
+"team": "TB"
 },
 "00-0035594": {
 "pos": "RB",
@@ -1942,7 +1949,7 @@
 },
 "00-0036265": {
 "pos": "RB",
-"team": "CAR"
+"team": "PHI"
 },
 "00-0036266": {
 "detail": "DT",
@@ -2196,7 +2203,7 @@
 "pos": "QB"
 },
 "00-0036395": {
-"detail": "SS",
+"detail": "FS",
 "idp_name": "K'Von Wallace",
 "pos": "S",
 "team": "BAL"
@@ -2422,6 +2429,10 @@
 "00-0036637": {
 "pos": "TE",
 "team": "KC"
+},
+"00-0036640": {
+"pos": "TE",
+"team": "BUF"
 },
 "00-0036642": {
 "detail": "DT",
@@ -4085,7 +4096,8 @@
 "00-0038545": {
 "detail": "DT",
 "idp_name": "Mazi Smith",
-"pos": "IDL"
+"pos": "IDL",
+"team": "GB"
 },
 "00-0038546": {
 "detail": "DE",
@@ -4120,7 +4132,7 @@
 "team": "LAC"
 },
 "00-0038554": {
-"detail": "FS",
+"detail": "SS",
 "idp_name": "Ji'Ayir Brown",
 "pos": "S",
 "team": "SF"
@@ -4451,6 +4463,7 @@
 },
 "00-0038740": {
 "pos": "WR",
+"team": "NO",
 "wr": "Outside"
 },
 "00-0038742": {
@@ -4647,7 +4660,7 @@
 "team": "ARI"
 },
 "00-0038986": {
-"detail": "SCB",
+"detail": "CB",
 "idp_name": "Nic Jones",
 "pos": "CB",
 "team": "NYG"
@@ -4881,6 +4894,11 @@
 "pos": "EDGE",
 "team": "NYJ"
 },
+"00-0039143": {
+"detail": "DE",
+"pos": "EDGE",
+"team": "CIN"
+},
 "00-0039146": {
 "pos": "WR",
 "wr": "Outside"
@@ -4978,6 +4996,10 @@
 "pos": "IDL",
 "team": "PHI"
 },
+"00-0039266": {
+"pos": "RB",
+"team": "CIN"
+},
 "00-0039277": {
 "detail": "ILB",
 "idp_name": "Jimmy Ciarlo",
@@ -5008,6 +5030,10 @@
 "00-0039299": {
 "pos": "RB",
 "team": "SEA"
+},
+"00-0039305": {
+"pos": "RB",
+"team": "NE"
 },
 "00-0039309": {
 "detail": "DT",
@@ -6004,6 +6030,11 @@
 "pos": "QB",
 "team": "MIA"
 },
+"00-0040016": {
+"detail": "DE",
+"pos": "IDL",
+"team": "GB"
+},
 "00-0040020": {
 "detail": "CB",
 "idp_name": "Micah Robinson",
@@ -6084,6 +6115,11 @@
 "pos": "LB",
 "team": "KC"
 },
+"00-0040073": {
+"detail": "CB",
+"pos": "CB",
+"team": "BAL"
+},
 "00-0040075": {
 "pos": "WR",
 "team": "BAL",
@@ -6118,6 +6154,10 @@
 "detail": "CB",
 "pos": "CB",
 "team": "KC"
+},
+"00-0040094": {
+"pos": "TE",
+"team": "MIA"
 },
 "00-0040100": {
 "detail": "ILB",
@@ -6400,7 +6440,7 @@
 "wr": "Outside"
 },
 "00-0040185": {
-"detail": "SS",
+"detail": "FS",
 "idp_name": "Marques Sigle",
 "pos": "S",
 "team": "SF"
@@ -6564,6 +6604,11 @@
 "00-0040242": {
 "pos": "RB",
 "team": "WAS"
+},
+"00-0040243": {
+"detail": "CB",
+"pos": "CB",
+"team": "NYG"
 },
 "00-0040248": {
 "detail": "DT",
@@ -6747,6 +6792,11 @@
 "idp_name": "Alijah Huzzie",
 "pos": "CB",
 "team": "JAX"
+},
+"00-0040414": {
+"detail": "DT",
+"pos": "IDL",
+"team": "MIA"
 },
 "00-0040425": {
 "detail": "FS",
@@ -7042,6 +7092,11 @@
 "pos": "IDL",
 "team": "MIA"
 },
+"00-0040658": {
+"detail": "OLB",
+"pos": "EDGE",
+"team": "BAL"
+},
 "00-0040660": {
 "detail": "DE",
 "idp_name": "Mykel Williams",
@@ -7049,7 +7104,7 @@
 "team": "SF"
 },
 "00-0040662": {
-"detail": "DE",
+"detail": "DT",
 "idp_name": "Ty Robinson",
 "pos": "IDL",
 "team": "PHI"
@@ -7264,7 +7319,7 @@
 "00-0040735": {
 "pos": "WR",
 "team": "CHI",
-"wr": "Outside"
+"wr": "Slot"
 },
 "00-0040736": {
 "pos": "TE",
@@ -7980,7 +8035,7 @@
 "team": "CHI"
 },
 "00-0041175": {
-"detail": "FS",
+"detail": "SS",
 "idp_name": "Skyler Thomas",
 "pos": "S",
 "team": "CHI"
@@ -8040,14 +8095,18 @@
 "team": "TB"
 },
 "00-0041256": {
-"detail": "DE",
+"detail": "OLB",
 "pos": "EDGE",
-"team": "KC"
+"team": "TB"
 },
 "00-0041261": {
 "detail": "DE",
 "pos": "IDL",
 "team": "PIT"
+},
+"00-0041263": {
+"pos": "TE",
+"team": "ARI"
 },
 "00-0041267": {
 "pos": "WR",
@@ -8103,7 +8162,7 @@
 "00-0041342": {
 "pos": "WR",
 "team": "CLE",
-"wr": "Outside"
+"wr": "Slot"
 },
 "00-0041354": {
 "detail": "FS",
@@ -8456,6 +8515,11 @@
 "team": "MIA",
 "wr": "Outside"
 },
+"00-0041526": {
+"detail": "ILB",
+"pos": "LB",
+"team": "MIA"
+},
 "00-0041527": {
 "detail": "SCB",
 "idp_name": "Kyle Louis",
@@ -8501,6 +8565,11 @@
 "idp_name": "Dillon Thieneman",
 "pos": "S",
 "team": "CHI"
+},
+"00-0041540": {
+"detail": "DT",
+"pos": "IDL",
+"team": "PHI"
 },
 "00-0041543": {
 "detail": "CB",
