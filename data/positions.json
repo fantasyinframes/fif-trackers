@@ -770,6 +770,11 @@
 "pos": "S",
 "team": "NYG"
 },
+"00-0034251": {
+"detail": "DE",
+"pos": "IDL",
+"team": "WAS"
+},
 "00-0034270": {
 "pos": "TE",
 "team": "DET"
@@ -1757,6 +1762,11 @@
 "detail": "DT",
 "pos": "IDL",
 "team": "LAC"
+},
+"00-0035961": {
+"detail": "ILB",
+"pos": "LB",
+"team": "CLE"
 },
 "00-0035993": {
 "pos": "QB",
@@ -3742,9 +3752,9 @@
 "team": "LA"
 },
 "00-0038038": {
-"detail": "SCB",
+"detail": "SS",
 "idp_name": "Kyle Hamilton",
-"pos": "CB",
+"pos": "S",
 "team": "BAL"
 },
 "00-0038039": {
@@ -5097,6 +5107,11 @@
 "pos": "CB",
 "team": "SF"
 },
+"00-0039346": {
+"detail": "ILB",
+"pos": "LB",
+"team": "PHI"
+},
 "00-0039347": {
 "detail": "ILB",
 "idp_name": "Trevin Wallace",
@@ -5495,9 +5510,10 @@
 "team": "MIN"
 },
 "00-0039725": {
-"detail": "CB",
+"detail": "SCB",
 "idp_name": "Jayden Price",
-"pos": "CB"
+"pos": "CB",
+"team": "MIA"
 },
 "00-0039732": {
 "pos": "QB",
@@ -5918,9 +5934,9 @@
 "wr": "Outside"
 },
 "00-0039895": {
-"detail": "DE",
+"detail": "DT",
 "idp_name": "Mike Hall Jr.",
-"pos": "EDGE",
+"pos": "IDL",
 "team": "CLE"
 },
 "00-0039898": {
@@ -6126,7 +6142,7 @@
 "wr": "Slot"
 },
 "00-0040076": {
-"detail": "DE",
+"detail": "DT",
 "idp_name": "Aeneas Peebles",
 "pos": "IDL",
 "team": "BAL"
@@ -6273,7 +6289,7 @@
 "team": "LAC"
 },
 "00-0040145": {
-"detail": "SS",
+"detail": "FS",
 "idp_name": "Caleb Ransaw",
 "pos": "S",
 "team": "JAX"
@@ -6531,7 +6547,7 @@
 "team": "JAX"
 },
 "00-0040213": {
-"detail": "FS",
+"detail": "SS",
 "idp_name": "Rayuan Lane III",
 "pos": "S",
 "team": "JAX"
@@ -7176,7 +7192,7 @@
 "team": "CLE"
 },
 "00-0040688": {
-"detail": "SS",
+"detail": "FS",
 "idp_name": "Malaki Starks",
 "pos": "S",
 "team": "BAL"
@@ -7294,7 +7310,7 @@
 "00-0040729": {
 "pos": "WR",
 "team": "LV",
-"wr": "Slot"
+"wr": "Outside"
 },
 "00-0040730": {
 "pos": "RB",
@@ -7476,7 +7492,7 @@
 "team": "DAL"
 },
 "00-0040883": {
-"detail": "SS",
+"detail": "FS",
 "idp_name": "Dalton Johnson",
 "pos": "S",
 "team": "LV"
@@ -7522,7 +7538,12 @@
 "00-0040894": {
 "pos": "WR",
 "team": "LV",
-"wr": "Slot"
+"wr": "Outside"
+},
+"00-0040902": {
+"detail": "DT",
+"pos": "IDL",
+"team": "LV"
 },
 "00-0040904": {
 "detail": "DT",
@@ -7538,6 +7559,11 @@
 "00-0040906": {
 "pos": "QB",
 "team": "KC"
+},
+"00-0040907": {
+"detail": "DT",
+"pos": "IDL",
+"team": "BAL"
 },
 "00-0040908": {
 "detail": "OLB",
@@ -7819,7 +7845,7 @@
 },
 "00-0041077": {
 "pos": "TE",
-"team": "MIA"
+"team": "TEN"
 },
 "00-0041078": {
 "detail": "ILB",
@@ -8181,6 +8207,11 @@
 "idp_name": "James Thompson Jr.",
 "pos": "IDL",
 "team": "SF"
+},
+"00-0041367": {
+"detail": "OLB",
+"pos": "EDGE",
+"team": "ARI"
 },
 "00-0041368": {
 "pos": "WR",
